@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="evaluation table.css" />
+  </head>
+  <body>
+    <div class="size">
+      <div class="fixed">
+        <div class="part1">
+          COLUMNS <input type="number" id="col" /> ROWS
+          <input type="number" id="row" /> EVALUATION
+          <select name="" id="calc">
+            <option value="+">ADD</option>
+            <option value="-">SUBTRACT</option>
+            <option value="*">MULTIPLY</option>
+            <option value="/">DIVIDE</option>
+          </select>
+        </div>
+
+        <div class="button">
+          <button onclick="evalu()">MAKE A TABLE</button>
+        </div>
+      </div>
+
+      <div
+        class="screen"
+        id="screen"
+        style="margin-top: 30px; text-align: center"
+      ></div>
+    </div>
+
+    <script src="evaluation table.js"></script>
+  </body>
+</html>
